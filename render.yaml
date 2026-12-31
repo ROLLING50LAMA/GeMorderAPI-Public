@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: gem-order-extraction-api
+    runtime: docker
+    plan: free
+    healthCheckPath: /health
+    envVars:
+      - key: GEM_API_KEY
+        generateValue: true
+      - key: GEM_IP_WHITELIST_ENABLED
+        value: "false"
+      - key: GEM_CORS_ALLOWED_ORIGINS
+        value: "*"

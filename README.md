@@ -53,9 +53,10 @@ $env:GEM_API_KEY = "your-strong-random-api-key"
 export GEM_API_KEY="your-strong-random-api-key"
 ```
 
-### 3. Build & Run
+### 3. Build, Test & Run
 
 ```bash
+mvn test
 mvn clean package
 java -jar target/gem-order-api-1.0.0.jar --spring.profiles.active=local
 ```
@@ -64,6 +65,19 @@ Open **`http://localhost:3000/`** in your browser, paste your `X-API-KEY` into t
 
 - [`samples/demo-digital-gem-contract.pdf`](samples/demo-digital-gem-contract.pdf) — Digital PDF with an embedded text layer (`digital_pdf`)
 - [`samples/demo-scanned-gem-contract.pdf`](samples/demo-scanned-gem-contract.pdf) — Image-only scanned PDF with no text layer (`ocr_scanned` via Tesseract OCR)
+
+---
+
+## Testing & Deployment
+
+- **Verify a fresh GitHub clone locally:**
+  ```bash
+  git clone https://github.com/ROLLING50LAMA/GeMorderAPI-Public.git
+  cd GeMorderAPI-Public
+  mvn test
+  ```
+- **Automated CI:** [`.github/workflows/ci.yml`](.github/workflows/ci.yml) runs `mvn -B test` (including both Digital PDFBox and Scanned Tesseract OCR tests) and builds the JAR on every push to `main`.
+- **Live Cloud Deployment (Docker / Render):** GitHub Pages only hosts static HTML/CSS/JS and cannot run a Java + Tesseract server. Use the included [`Dockerfile`](Dockerfile) and [`render.yaml`](render.yaml) to deploy directly on **Render**, **Railway**, **Fly.io**, or any Docker host (setting `GEM_API_KEY` and `GEM_IP_WHITELIST_ENABLED=false` for public cloud access).
 
 ---
 
