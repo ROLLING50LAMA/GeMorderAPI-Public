@@ -16,5 +16,5 @@ WORKDIR /app
 COPY --from=build /app/target/gem-order-api-1.0.0.jar app.jar
 
 EXPOSE 3000
-ENV SERVER_PORT=3000
-ENTRYPOINT ["java", "-jar", "app.jar"]
+ENV PORT=3000
+ENTRYPOINT ["java", "-XX:MaxRAMPercentage=75.0", "-jar", "app.jar"]

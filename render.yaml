@@ -11,3 +11,5 @@ services:
         value: "false"
       - key: GEM_CORS_ALLOWED_ORIGINS
         value: "*"
+      - key: TESSERACT_LANG
+        value: eng
