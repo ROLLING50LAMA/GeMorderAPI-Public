@@ -72,3 +72,12 @@ Open **`http://localhost:3000/`** in your browser, paste your `X-API-KEY` into t
 - **[User Manual (`USER_MANUAL.md`)](USER_MANUAL.md)** — Full setup guide, how the system works, configuration reference, REST API documentation, and troubleshooting.
 - **[`.env.example`](.env.example)** — Environment variable template.
 - **[`application-local.properties.example`](application-local.properties.example)** — Local Spring profile template.
+
+---
+
+## License & Attribution
+
+Licensed under the **[Apache License 2.0](LICENSE)** — Copyright © 2026 **Prabhleen Kaur** ([@ROLLING50LAMA](https://github.com/ROLLING50LAMA)).
+
+If you use, fork, or redistribute this project or build derivative works from it, you must retain the copyright notice, [`LICENSE`](LICENSE), and [`NOTICE`](NOTICE) attribution file, and clearly credit the original author (**Prabhleen Kaur / ROLLING50LAMA**) with a link to this repository.
+
