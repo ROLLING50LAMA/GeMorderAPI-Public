@@ -1,0 +1,42 @@
+# Maven targets
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.restore
+release.properties
+dependency-reduced-pom.xml
+buildNumber.properties
+.mvn/timing.properties
+.mvn/wrapper/maven-wrapper.jar
+
+# IDE specific files
+.idea/
+*.iml
+*.iws
+.settings/
+.classpath
+.project
+.metadata/
+.tmp/
+.vscode/
+
+# OS specific files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.DS_Store
+
+# Temporary uploads and logs
+uploads/
+logs/
+*.log
+
+# Secrets and local configuration overrides (never commit real keys or internal IPs)
+.env
+.env.local
+.env.*.local
+application-local.properties
+application-prod.properties
+*.properties.local
+*.properties.dev

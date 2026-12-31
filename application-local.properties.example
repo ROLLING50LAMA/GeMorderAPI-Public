@@ -1,0 +1,28 @@
+# =============================================================================
+# Local Profile Override Example
+# Copy to `src/main/resources/application-local.properties` (git-ignored) or
+# place alongside the JAR and run:
+#   java -jar gem-order-api-1.0.0.jar --spring.profiles.active=local
+# =============================================================================
+
+server.port=3000
+
+# Replace with your own strong random secret key
+app.security.api-key.enabled=true
+app.security.api-key=replace-with-your-generated-secret-key
+app.security.api-key.allow-query-param=false
+
+# Restrict to localhost and office/LAN subnets (or set enabled=false)
+app.security.ip-whitelist.enabled=true
+app.security.ip-whitelist.allowed-prefixes=127.0.0.1,::1,::ffff:127.0.0.1,0:0:0:0:0:0:0:1,192.168.,10.
+app.security.ip-whitelist.trust-proxy-headers=false
+
+# Allowed browser origins for CORS
+app.security.cors.allowed-origins=http://localhost:3000
+
+# Optional: customize for your organization's internal Purchase Order PDFs
+# app.parser.buyer.organization-name=Example Public Sector Undertaking
+# app.parser.buyer.gstin=00AAAAA0000A1Z5
+# app.parser.buyer.consignee-email-domain=example.org
+# app.parser.po.header-keyword=EXAMPLE ORG
+# app.parser.po.default-consignee-address=Central Receiving Stores, Example City - 100001
